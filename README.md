@@ -28,7 +28,7 @@ All models share the same 38 SHAP/RFECV-selected features and the same stratifie
 ## Quick Start
 
 ```bash
-git clone <this-repo>
+git clone https://github.com/johnmwangimegwe/Advanced-Neural-Network-Fraud-Detection.git
 pip install torch torch-geometric scikit-learn xgboost imbalanced-learn shap pandas numpy matplotlib seaborn
 jupyter notebook Advanced_Neural_Network_Fraud_Detection.ipynb
 ```
