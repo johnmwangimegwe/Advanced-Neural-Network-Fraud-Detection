@@ -8,10 +8,10 @@ When resources are scarce - investigator attention, hospital beds, loans, trust 
 
 This project trains **nine models** on 10,000 insurance claims (5% fraud) under one identical evaluation framework, and shows that:
 
-- **Graph structure alone cut demographic disparity up to 10×** — before any fairness engineering (NN DPD: 0.166 → plain GNNs: 0.009–0.026)
-- **A fairness penalty in the loss function drove disparity to statistical parity** — Fair-Focal-GAT DPD = **0.0031**, a 98% reduction vs the neural network baseline
-- **The predictive cost was ~2%** — GraphSAGE matched the best tabular model's PR-AUC (0.167 vs 0.171) at 20× less disparity
-- **Fairness is multi-dimensional** — our hybrid passed demographic parity but failed equal opportunity; never report one fairness number
+- **Graph structure alone cut demographic disparity up to 10×** - before any fairness engineering (NN DPD: 0.166 → plain GNNs: 0.009–0.026)
+- **A fairness penalty in the loss function drove disparity to statistical parity** - Fair-Focal-GAT DPD = **0.0031**, a 98% reduction vs the neural network baseline
+- **The predictive cost was ~2%** - GraphSAGE matched the best tabular model's PR-AUC (0.167 vs 0.171) at 20× less disparity
+- **Fairness is multi-dimensional** - our hybrid passed demographic parity but failed equal opportunity; never report one fairness number
 
 ## Models Compared
 
